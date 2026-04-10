@@ -1,11 +1,38 @@
-<div align="center">
+# Explosion Demo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Directory Tree
+```
+/
+├── public/
+│   └── importmap.js
+├── src/
+│   ├── Asset/
+│   │   ├── 3D Model/
+│   │   ├── Icon/
+│   │   ├── Illustration/
+│   │   ├── Image/
+│   │   ├── Typeface/
+│   │   └── Video/
+│   ├── components/
+│   │   ├── App/
+│   │   ├── Core/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Explosion.tsx
+│   │   │   ├── Player.tsx
+│   │   │   └── Projectile.tsx
+│   │   ├── Package/
+│   │   ├── Page/
+│   │   │   └── Home.tsx
+│   │   └── Section/
+│   │       └── Scene.tsx
+│   ├── store/
+│   │   └── appStore.ts
+│   ├── styles/
+│   │   └── theme.ts
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+```
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## ELI10 TLDR
+This is a simple 3D game where you can walk around and shoot glowing yellow balls that explode when they hit things. It uses React, Three.js, and GSAP for animations.
